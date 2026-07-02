@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Project Website - Jop</title>
+  <link rel="stylesheet" href="contact.css">
+  <link rel="icon" href="afbeeldingen/racinglogo.avif">
+</head>
+
+<body>
+
+    <nav class="topnav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="info.html">Info</a></li>
+      <li><a href="jaaroverzicht.html">Jaaroverzicht</a></li>
+      <li><a href="puntenstanden.html">Puntenstanden</a></li>
+      <li><a href="news.html">Breaking News</a></li>
+      <li><a href="legendes.html">Legendes</a></li>
+      <li><a href="bekenden.html">Bekenden</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+          </ul>
+  </nav>
+
+    <fieldset>
+      <legend><h2>Contact Formulier</h2></legend>
+      <form action="mailto:123072@chrlyceumdelft.nl" method="post" enctype="text/plain">
+    
+        Soort probleem:
+        <div>
+          <select id="Salutation" name="Soortprobleem">
+            <option value="vraag">Vraag</option>
+            <option value="fout">Fout</option>
+            <option value="opmerking">Opmerking</option>
+            <option value="overig">Overig</option>
+          </select>
+        </div>
+
+        <div></div>
+    
+        Voornaam: <input type="text" name="Voornaam">
+    
+        <div></div>
+
+        Achternaam: <input type="text" name="Achternaam">
+
+        <div></div>
+
+        E-mail: <input type="email" name="E-mail">
+
+        <div></div>
+    
+        Overig:
+        <div>
+          <textarea name="Bericht" rows="4" cols="30"></textarea>
+        </div>
+
+        <div></div>
+    
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+        </form>
+        </fieldset>
+
+</body>
